@@ -9,7 +9,7 @@ Go to a page and click the edit icon. Then, add your comment to the comments fro
 layout: single
 title: ...
 ...
-comments:
+comment_list:
     - date: 2016-05-14 06:05:33
       name: "Maik"
       message: "First"
