@@ -2,7 +2,7 @@ Welcome to the mediavrog.github.io wiki!
 
 ## How to comment
 
-Go to a page and click the edit icon. Then, add your comment to the comments front matter array and create a PR.
+Go to a page and click the edit icon. Then, add your comment to the _end_ of the comments front matter array and create a PR.
 
 ```
 ---
